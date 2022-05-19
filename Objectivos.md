@@ -1,0 +1,2 @@
+Objectivo general
+Objectivos especificos
